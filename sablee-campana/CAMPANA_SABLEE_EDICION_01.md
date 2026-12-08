@@ -1,7 +1,7 @@
 # Sablée Pastelería · Pan Dulce Artesanal, Edición 01
 **Campaña de lanzamiento · 4 días · Instagram + WhatsApp · Precio de lanzamiento $9.990**
 
-> Estado: textos, piezas, guion de Reel y planilla listos. Las piezas tienen un recuadro marcado "FOTO REAL" porque **las dos fotografías no llegaron** (ver §0). Cuando las pongas en `fotos/`, se regeneran con un comando.
+> Estado: **piezas generadas con tus dos fotos reales** (`fotos/foto-1.jpg`, `fotos/foto-2.jpg`). Pendientes solo los datos de §0 (usuario, WhatsApp, entrega, pago, fecha límite).
 
 ---
 
@@ -11,7 +11,7 @@ Sin esto la campaña no se puede publicar tal cual. Ninguno de estos datos está
 
 | # | Dato | Por qué importa | Dónde entra |
 |---|------|-----------------|-------------|
-| 1 | **Las 2 fotos originales** | Son el protagonista de todas las piezas | `fotos/foto-1.jpg` y `fotos/foto-2.jpg` |
+| 1 | ~~Las 2 fotos originales~~ ✅ recibidas y aplicadas | | |
 | 2 | **Usuario de Instagram y número de WhatsApp** | Para el link `wa.me/54…` y el cierre de cada pieza | Bio, caption, sticker de link |
 | 3 | **Cómo se entrega:** ¿retiro, envío, zona? | Lo primero que van a preguntar | Respuestas rápidas (§7) |
 | 4 | **Cómo se paga y si pedís seña** | Convierte la consulta en pedido | Respuestas rápidas (§7) |

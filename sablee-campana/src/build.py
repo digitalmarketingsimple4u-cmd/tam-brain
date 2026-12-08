@@ -46,7 +46,7 @@ h1 em{color:var(--red);font-style:italic}
 def photo_html(slot, h, focus="50% 50%", zoom=1.0, label=""):
     p = photo_path(slot)
     if p:
-        inner = f'<img src="file://{p}" style="object-position:{focus};transform:scale({zoom})">'
+        inner = f'<img src="file://{p}" style="object-position:{focus};transform-origin:{focus};transform:scale({zoom})">'
     else:
         inner = f'<div class="ph">📷 FOTO REAL<b>poner fotos/{slot}.jpg<br>{html.escape(label)}</b></div>'
     return inner
@@ -75,28 +75,28 @@ S = lambda name, folder="historias", **k: pieces.append(page(name, folder, 1080,
 F("D1_feed_lanzamiento", slot="foto-1", ph_label="todas las variedades juntas", h_photo=720, kicker="Primer lanzamiento de Sablée",
   title="¡Llegó nuestra primera edición de <em>Pan Dulce Artesanal</em>!", sub="", chip=("$9.990","Precio de lanzamiento"),
   cta="Escribinos por mensaje privado para reservar el tuyo", tm=64, fs=60, cs=28, pt=56, pb=56)
-F("D3_feed_detalles", slot="foto-2", ph_label="primer plano frutos secos + glasé", h_photo=670, focus="50% 40%", zoom=1.15,
+F("D3_feed_detalles", slot="foto-2", ph_label="primer plano frutos secos + glasé", h_photo=670, focus="66% 35%", zoom=1.7,
   kicker="Edición 01", title="Los detalles hacen la diferencia", sub="Glasé blanco, frutos secos, pasas y una presentación pensada para lucirse en la mesa.",
   chip=("$9.990","Precio de lanzamiento"), cta="¿Ya reservaste el tuyo?", tm=64, fs=62, ss=28, cs=30, pt=56, pb=56, btn_class="g")
 
 # ---------- HISTORIAS INSTAGRAM ----------
-S("D1_s1_anuncio", slot="foto-1", ph_label="variedades", h_photo=900, kicker="Primer lanzamiento", title="¡Llegó nuestra primera edición!",
+S("D1_s1_anuncio", slot="foto-1", ph_label="variedades", h_photo=900, focus="46% 50%", kicker="Primer lanzamiento", title="¡Llegó nuestra primera edición!",
   sub="Pan Dulce Artesanal · Edición 01", fs=76, tm=60)
 S("D1_s2_presentacion", slot="foto-2", ph_label="producto", h_photo=900, kicker="Pan Dulce Artesanal", title="Formato alto, glasé blanco y mucho detalle",
   sub="Decorado con frutos secos, pasas y más. Y una variedad con chips de chocolate.", fs=68, tm=60)
 S("D1_s3_precio", slot="foto-1", ph_label="variedades", h_photo=560, kicker="Precio de lanzamiento", title="Pan Dulce Artesanal", sub="Edición 01", bigprice=True, center=True, fs=58, tm=50)
 S("D1_s4_reservar", slot="foto-2", ph_label="producto", h_photo=760, kicker="Reservas abiertas", title="Reservá el tuyo", sub="Escribinos por mensaje privado.", cta="Escribinos 💬", fs=88, tm=60)
-S("D2_s1_team_chocolate", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=720, focus="50% 50%", kicker="Pan dulce con chips de chocolate", title="¿Sos team chocolate?", sub="", fs=92, tm=50)
-S("D2_s2_reserva_chocolate", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=860, kicker="Edición 01", title="Team chocolate, reservá el tuyo", sub="Pan Dulce Artesanal · $9.990", cta="Escribinos 💬", fs=76, tm=60)
+S("D2_s1_team_chocolate", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=720, focus="38% 58%", zoom=1.7, kicker="Pan dulce con chips de chocolate", title="¿Sos team chocolate?", sub="", fs=92, tm=50)
+S("D2_s2_reserva_chocolate", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=860, focus="38% 58%", zoom=1.5, kicker="Edición 01", title="Team chocolate, reservá el tuyo", sub="Pan Dulce Artesanal · $9.990", cta="Escribinos 💬", fs=76, tm=60)
 S("D4_s1_seguimos", slot="foto-1", ph_label="variedades", h_photo=900, kicker="Edición 01", title="¡Seguimos tomando pedidos!", sub="Pan Dulce Artesanal, elaboración artesanal.", fs=84, tm=60)
 S("D4_s2_precio_reserva", slot="foto-2", ph_label="producto", h_photo=560, kicker="Precio de lanzamiento", title="Pan Dulce Artesanal", sub="Consultá y reservá por mensaje privado.", bigprice=True, center=True, cta="Escribinos 💬", fs=58, tm=40)
 
 # ---------- ESTADOS DE WHATSAPP ----------
 S("WA_D1_lanzamiento", "whatsapp", slot="foto-1", ph_label="variedades", h_photo=860, kicker="Primer lanzamiento de Sablée", title="¡Llegó nuestra primera edición de Pan Dulce Artesanal!",
   sub="$9.990 · Precio de lanzamiento", cta="Escribinos por acá para reservar", fs=64, tm=50, ss=34, cs=28)
-S("WA_D2_chocolate", "whatsapp", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=1000, kicker="Pan dulce con chips de chocolate", title="¿Sos team chocolate?",
+S("WA_D2_chocolate", "whatsapp", slot="foto-1", ph_label="variedad con chips de chocolate", h_photo=1000, focus="38% 58%", zoom=1.5, kicker="Pan dulce con chips de chocolate", title="¿Sos team chocolate?",
   sub="Contestá este estado y contanos 🍫", fs=88, tm=50, ss=36)
-S("WA_D3_detalles", "whatsapp", slot="foto-2", ph_label="primer plano", h_photo=900, focus="50% 40%", zoom=1.15, kicker="Edición 01", title="Los detalles hacen la diferencia",
+S("WA_D3_detalles", "whatsapp", slot="foto-2", ph_label="primer plano", h_photo=900, focus="66% 35%", zoom=1.9, kicker="Edición 01", title="Los detalles hacen la diferencia",
   sub="¿Ya reservaste el tuyo?", cta="Escribinos por acá", fs=72, tm=50, ss=36, btn_class="g")
 S("WA_D4_seguimos", "whatsapp", slot="foto-1", ph_label="variedades", h_photo=760, kicker="Edición 01 · $9.990", title="¡Seguimos tomando pedidos!",
   sub="Pan Dulce Artesanal. Escribinos por acá y reservá el tuyo.", cta="Escribinos 💬", fs=80, tm=50, ss=34)
@@ -105,8 +105,8 @@ S("WA_D4_seguimos", "whatsapp", slot="foto-1", ph_label="variedades", h_photo=76
 R = lambda name, **k: pieces.append(page(name, "reel", 1080, 1920, pt=250, pb=340, **k))
 R("R1_gancho", slot="foto-1", ph_label="variedades", h_photo=1000, kicker="Primer lanzamiento", title="Llegó la Edición 01", fs=92, tm=50)
 R("R2_formato", slot="foto-1", ph_label="variedades", h_photo=1000, kicker="Pan Dulce Artesanal", title="Formato alto, glasé blanco", fs=78, tm=50)
-R("R3_detalle", slot="foto-2", ph_label="primer plano", h_photo=1000, focus="50% 40%", zoom=1.2, kicker="Los detalles", title="Frutos secos y pasas", fs=84, tm=50)
-R("R4_chocolate", slot="foto-1", ph_label="chips de chocolate", h_photo=1000, kicker="Y también", title="Con chips de chocolate", fs=82, tm=50)
+R("R3_detalle", slot="foto-2", ph_label="primer plano", h_photo=1000, focus="66% 35%", zoom=2.0, kicker="Los detalles", title="Frutos secos y pasas", fs=84, tm=50)
+R("R4_chocolate", slot="foto-1", ph_label="chips de chocolate", h_photo=1000, focus="38% 58%", zoom=1.5, kicker="Y también", title="Con chips de chocolate", fs=82, tm=50)
 R("R5_precio", slot="foto-2", ph_label="producto", h_photo=560, kicker="Precio de lanzamiento", title="Pan Dulce Artesanal", bigprice=True, center=True, fs=58, tm=40)
 R("R6_cta", slot="foto-1", ph_label="variedades", h_photo=760, kicker="Reservas abiertas", title="Reservá el tuyo", sub="Escribinos por mensaje privado.", cta="Escribinos 💬", fs=88, tm=60)
 
