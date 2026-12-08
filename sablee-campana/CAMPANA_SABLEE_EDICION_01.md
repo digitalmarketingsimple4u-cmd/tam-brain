@@ -1,28 +1,43 @@
 # Sablée Pastelería · Pan Dulce Artesanal, Edición 01
 **Campaña de lanzamiento · 4 días · Instagram + WhatsApp · Precio de lanzamiento $9.990**
 
-> Estado: **piezas generadas con tus dos fotos reales** (`fotos/foto-1.jpg`, `fotos/foto-2.jpg`). Pendientes solo los datos de §0 (usuario, WhatsApp, entrega, pago, fecha límite).
+> Estado: **lista para publicar.** Piezas con tus fotos reales, usuario, entregas y edición limitada incorporados. Solo quedan 2 detalles menores en §0.
 
 ---
 
-## 0. Lo que necesito de vos (en orden de urgencia)
+## 0. Datos del negocio (confirmados) y lo que queda pendiente
 
-Sin esto la campaña no se puede publicar tal cual. Ninguno de estos datos está inventado en las piezas.
+| Dato | Valor | Dónde se usa |
+|------|-------|--------------|
+| Instagram | **@pasteleria_sablee** | Encabezado de cada pieza y bio |
+| WhatsApp | **11 3287-5676** → link `https://wa.me/5491132875676` | Sticker de link, bio, respuestas |
+| Entrega | **Retiro por González Catán** o **entrega hasta 3 km** de González Catán | Historia D1-s4, respuestas rápidas |
+| Pago | **Seña por transferencia** para reservar; también se acepta efectivo | Respuestas rápidas |
+| Fechas de entrega | **23/12** (Navidad) y **30/12** (Año Nuevo) | Historia D4-s2, respuestas |
+| Cantidad | **Edición limitada** (sin número publicado) | Día 4, reel |
+| Frase de venta | *"Pan dulce tradicional, pero artesanal. El de siempre, el que te gusta."* | Captions e historias |
 
-| # | Dato | Por qué importa | Dónde entra |
-|---|------|-----------------|-------------|
-| 1 | ~~Las 2 fotos originales~~ ✅ recibidas y aplicadas | | |
-| 2 | **Usuario de Instagram y número de WhatsApp** | Para el link `wa.me/54…` y el cierre de cada pieza | Bio, caption, sticker de link |
-| 3 | **Cómo se entrega:** ¿retiro, envío, zona? | Lo primero que van a preguntar | Respuestas rápidas (§7) |
-| 4 | **Cómo se paga y si pedís seña** | Convierte la consulta en pedido | Respuestas rápidas (§7) |
-| 5 | **Fecha límite de pedidos y fecha de entrega** (¿antes del 24/12?) | Da urgencia **real** sin inventar escasez | Día 4 |
-| 6 | **¿Hay cantidad limitada?** | Si es real, "edición limitada" es un buen argumento. Si no, no se usa | Día 4 |
-| 7 | Logo / tipografía de la marca (si existe) | Ahora uso un logotipo de texto provisorio | Todas las piezas |
-| 8 | Peso, ingredientes, vida útil (solo si querés comunicarlos) | **No los incluí** porque no están confirmados | Opcional |
+**Supuestos que hice (corregime si no son así):**
+1. El link de WhatsApp asume que 11 3287-5676 es un celular de Buenos Aires (formato `54 9 11…`).
+2. Entendí "Pido seña, transferencia. Efectivo" como: la seña se paga por transferencia y se acepta efectivo (por ejemplo, el saldo al retirar). Si es distinto, avisame.
+3. "Edición limitada" se usa **sin decir cuántas unidades**, porque no tengo el número.
 
-**Nombre de las variedades:** en las piezas hablo de "con frutos secos y pasas" y "con chips de chocolate", que es lo que se ve en tus fotos según el brief. Si tienen un nombre propio, pasámelo.
+**Pendiente (no bloquea publicar):**
+- **Monto de la seña** (¿50%? ¿un monto fijo?) y **datos para la transferencia** (CBU/alias): van en la respuesta rápida "Cómo reservar".
+- **Fecha límite para pedir** cada entrega (ej.: pedidos para el 23/12 hasta el __). Es la mejor urgencia real que tenés; con ese dato la sumo al Día 4.
+- Logo o tipografía de marca (hoy es un logotipo de texto provisorio).
+- Peso, ingredientes y vida útil: **no se mencionan** porque no están confirmados.
 
-**Fecha:** hoy es martes 8/12, que es feriado. Gente en casa y con el teléfono en mano: buen día para arrancar. Si las fotos llegan tarde, corré el calendario un día; el orden no cambia.
+**Bio de Instagram sugerida:**
+```
+Pastelería artesanal 🎄
+Pan Dulce Artesanal · Edición 01 (limitada)
+Retiro en González Catán · Entregas hasta 3 km
+👇 Reservá por mensaje o WhatsApp
+wa.me/5491132875676
+```
+
+**Fecha:** hoy es martes 8/12 (feriado). Si la publicación se demora, corré el calendario un día.
 
 ---
 
@@ -61,13 +76,17 @@ Regla que ordena todo: **cada pieza termina con una acción concreta** (escribir
 ```
 ¡Llegó nuestra primera edición de Pan Dulce Artesanal! 🎄
 
+Pan dulce tradicional, pero artesanal. El de siempre, el que te gusta.
+
 Es el primer lanzamiento de Sablée Pastelería y lo preparamos con mucho cuidado: formato alto, cubierta de glasé blanco y decoración con frutos secos, pasas y más. Y tenemos una variedad con chips de chocolate 🍫
 
 Precio de lanzamiento: $9.990
 
+Edición limitada. Retiro por González Catán o entrega hasta 3 km. Entregas el 23/12 y el 30/12.
+
 Para reservar el tuyo, escribinos por mensaje privado. ¡Te esperamos!
 
-#PanDulce #PanDulceArtesanal #Navidad #PasteleriaArtesanal #Sablee #Argentina
+#PanDulce #PanDulceArtesanal #Navidad #PasteleriaArtesanal #GonzalezCatan #LaMatanza #Sablee
 ```
 *(Hashtags: ver criterio en §9.)*
 
@@ -77,7 +96,7 @@ Para reservar el tuyo, escribinos por mensaje privado. ¡Te esperamos!
 | s1 | `D1_s1_anuncio` | ¡Llegó nuestra primera edición! · Pan Dulce Artesanal · Edición 01 | — |
 | s2 | `D1_s2_presentacion` | Formato alto, glasé blanco y mucho detalle · decorado con frutos secos, pasas y más · una variedad con chips de chocolate | — |
 | s3 | `D1_s3_precio` | Precio de lanzamiento $9.990 | — |
-| s4 | `D1_s4_reservar` | Reservá el tuyo · Escribinos por mensaje privado | Agregar sticker de **link a WhatsApp** (`wa.me/54…`) |
+| s4 | `D1_s4_reservar` | Reservá el tuyo · Escribinos por mensaje privado. Retiro por González Catán o entrega hasta 3 km | Agregar sticker de **link a WhatsApp** (`wa.me/54…`) |
 
 ---
 
@@ -112,9 +131,10 @@ Los detalles hacen la diferencia ✨
 
 Glasé blanco, frutos secos, pasas y un molde de papel decorado que lo hace lucir en cualquier mesa. Así es nuestro Pan Dulce Artesanal, Edición 01.
 
-Precio de lanzamiento: $9.990
+Precio de lanzamiento: $9.990 · Edición limitada
 
 ¿Ya reservaste el tuyo? Escribinos por mensaje privado 💬
+Retiro por González Catán o entrega hasta 3 km.
 
 #PanDulce #PanDulceArtesanal #Navidad #PasteleriaArtesanal #Sablee
 ```
@@ -151,19 +171,30 @@ Cuadros de referencia: `piezas/reel/R1…R6.png` · Borrador armado: `piezas/ree
 
 | Hora | Archivo | Texto | Acción manual |
 |------|---------|-------|---------------|
-| 12:30 | `D4_s1_seguimos` | ¡Seguimos tomando pedidos! · Pan Dulce Artesanal | Sticker de link |
-| 20:30 | `D4_s2_precio_reserva` | Precio de lanzamiento $9.990 · Consultá y reservá por mensaje privado | Sticker de link. **Si tenés fecha límite de pedidos (dato #5), agregala en texto** |
+| 12:30 | `D4_s1_seguimos` | ¡Seguimos tomando pedidos! · Edición limitada de Pan Dulce Artesanal. El de siempre, pero artesanal | Sticker de link a WhatsApp |
+| 20:30 | `D4_s2_precio_reserva` | Precio de lanzamiento $9.990 · Entregas el 23/12 y el 30/12. Reservá por mensaje privado | Sticker de link. **Cuando tengas la fecha límite de pedidos, agregala como texto** |
 
 Sumá a mano historias con **producción real** (el pan dulce en el molde, empaque, la mesa lista): construyen confianza, que es lo que decide una compra en una marca nueva. No hace falta que sean lindas, hace falta que sean reales.
 
-### Respuestas rápidas (copiá, pegá y completá lo que falta)
-Configurá estas en *Respuestas rápidas* de Instagram y WhatsApp Business.
+### Respuestas rápidas (copiá y pegá; configuralas en Instagram y WhatsApp Business)
 
-- **Saludo/consulta:** "¡Hola! Gracias por escribirnos 😊 Nuestro Pan Dulce Artesanal Edición 01 cuesta $9.990. ¿Cuántos querés reservar y cuál variedad te gusta más: con frutos secos y pasas o con chips de chocolate?"
-- **Cómo reservar:** "Para reservar necesito tu nombre, cantidad y variedad. [COMPLETAR: forma de pago / seña]. Apenas lo confirmemos te aviso."
-- **Entrega:** "[COMPLETAR: retiro en ___ / envíos a ___]. Las entregas son [COMPLETAR: fecha]."
-- **Seguimiento (si quedó sin responder, al día siguiente):** "¡Hola! ¿Pudiste pensar lo del pan dulce? Si querés te lo reservo 🎄"
-- **Confirmación:** "¡Listo, tu pedido quedó confirmado! Cantidad: __ · Variedad: __ · Total: $__. Gracias por ser parte de nuestra primera edición ❤️"
+- **Consulta / saludo:**
+> ¡Hola! Gracias por escribirnos 😊 Nuestro Pan Dulce Artesanal Edición 01 cuesta $9.990. Es pan dulce tradicional, pero artesanal: el de siempre, el que te gusta. ¿Cuántos querés reservar y cuál variedad te gusta más: con frutos secos y pasas o con chips de chocolate?
+
+- **Entrega:**
+> Retiramos por González Catán, o te lo llevamos si estás hasta 3 km de González Catán. Entregamos el 23/12 (para Navidad) y el 30/12 (para Año Nuevo). ¿Para cuál fecha lo necesitás?
+
+- **Cómo reservar (completar seña y datos):**
+> Para reservar pedimos una seña por transferencia de **[COMPLETAR: monto o %]**. Alias/CBU: **[COMPLETAR]**. El resto lo abonás **[COMPLETAR: en efectivo al retirar/entregar]**. Cuando me mandes el comprobante, te confirmo el pedido 🎄
+
+- **Es edición limitada:**
+> Es una edición limitada, por eso conviene reservar con tiempo para asegurarte el tuyo.
+
+- **Seguimiento (si quedó sin respuesta, al día siguiente):**
+> ¡Hola! ¿Pudiste pensar lo del pan dulce? Si querés te lo reservo 🎄 Entregamos el 23/12 y el 30/12.
+
+- **Confirmación:**
+> ¡Listo, tu pedido quedó confirmado! Cantidad: __ · Variedad: __ · Total: $__ · Seña recibida: $__ · Entrega/retiro: __/12. Gracias por ser parte de nuestra primera edición ❤️
 
 ---
 
@@ -176,7 +207,7 @@ Se publican a mano desde el celular. Dos estados por día, **12:30 y 20:30**, as
 | 1 | `WA_D1_lanzamiento` | ¡Llegó nuestra primera edición de Pan Dulce Artesanal! $9.990 · Precio de lanzamiento. Escribinos por acá para reservar |
 | 2 | `WA_D2_chocolate` | ¿Sos team chocolate? Contestá este estado y contanos 🍫 |
 | 3 | `WA_D3_detalles` | Los detalles hacen la diferencia. ¿Ya reservaste el tuyo? Escribinos por acá |
-| 4 | `WA_D4_seguimos` | ¡Seguimos tomando pedidos! Edición 01 · $9.990. Escribinos por acá y reservá el tuyo |
+| 4 | `WA_D4_seguimos` | ¡Seguimos tomando pedidos! Edición limitada · Entregas 23/12 y 30/12. Escribinos por acá y reservá el tuyo |
 
 **Tip:** pasale el primer estado a tus contactos por mensaje directo a 10–20 conocidos que sepas interesados. Para un emprendimiento nuevo, los primeros pedidos casi siempre vienen del círculo cercano.
 
@@ -239,8 +270,8 @@ Después de los 4 días mirá en *Estadísticas > Cuándo están activos tus seg
 ## 11. Lista de control antes de publicar
 
 - [ ] Fotos reales puestas y piezas regeneradas
-- [ ] Usuario de Instagram y link `wa.me/54…` en la bio
-- [ ] Respuestas rápidas completas (pago, entrega, fecha límite)
+- [ ] Bio actualizada con `wa.me/5491132875676`
+- [ ] Respuestas rápidas completas (monto de seña y alias/CBU)
 - [ ] Piezas D1 y D3 programadas (19:30)
 - [ ] Planilla abierta en el celular
 - [ ] Probar el mensaje privado desde otra cuenta
