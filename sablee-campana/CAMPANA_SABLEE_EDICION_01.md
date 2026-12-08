@@ -1,5 +1,5 @@
 # Sablée Pastelería · Pan Dulce Artesanal, Edición 01
-**Campaña de lanzamiento · 4 días · Instagram + WhatsApp · Precio de lanzamiento $9.990**
+**Campaña de lanzamiento · 2 días + mantenimiento · Instagram + WhatsApp · Precio de lanzamiento $9.990**
 
 > Estado: **lista para publicar.** Piezas con tus fotos reales, usuario, entregas y edición limitada incorporados. Solo quedan 2 detalles menores en §0.
 
@@ -13,8 +13,8 @@
 | WhatsApp | **11 3287-5676** → link `https://wa.me/5491132875676` | Sticker de link, bio, respuestas |
 | Entrega | **Retiro por González Catán** o **entrega hasta 3 km** de González Catán | Historia D1-s4, respuestas rápidas |
 | Pago | **Seña por transferencia** para reservar; también se acepta efectivo | Respuestas rápidas |
-| Fechas de entrega | **23/12** (Navidad) y **30/12** (Año Nuevo) | Historia D4-s2, respuestas |
-| Cantidad | **Edición limitada** (sin número publicado) | Día 4, reel |
+| Fechas de entrega | **23/12** (Navidad) y **30/12** (Año Nuevo) | Historia D4-s2 (Día 2), respuestas |
+| Cantidad | **Edición limitada** (sin número publicado) | Día 2, reel |
 | Frase de venta | *"Pan dulce tradicional, pero artesanal. El de siempre, el que te gusta."* | Captions e historias |
 
 **Supuestos que hice (corregime si no son así):**
@@ -24,7 +24,7 @@
 
 **Pendiente (no bloquea publicar):**
 - **Monto de la seña** (¿50%? ¿un monto fijo?) y **datos para la transferencia** (CBU/alias): van en la respuesta rápida "Cómo reservar".
-- **Fecha límite para pedir** cada entrega (ej.: pedidos para el 23/12 hasta el __). Es la mejor urgencia real que tenés; con ese dato la sumo al Día 4.
+- **Fecha límite para pedir** cada entrega (ej.: pedidos para el 23/12 hasta el __). Es la mejor urgencia real que tenés; con ese dato la sumo al Día 2.
 - Logo o tipografía de marca (hoy es un logotipo de texto provisorio).
 - Peso, ingredientes y vida útil: **no se mencionan** porque no están confirmados.
 
@@ -37,22 +37,49 @@ Retiro en González Catán · Entregas hasta 3 km
 wa.me/5491132875676
 ```
 
-**Fecha:** hoy es martes 8/12 (feriado). Si la publicación se demora, corré el calendario un día.
+**Fecha:** hoy es martes 8/12 (feriado). El Día 1 es el miércoles 9/12; si podés arrancar esta misma noche con el feed, ganás un día de reservas.
 
 ---
 
-## 1. Lógica de la campaña (el embudo)
+## 1. Calendario vigente: 2 días + mantenimiento
 
-| Día | Etapa | Pieza | Qué trabaja | Señal de éxito |
-|-----|-------|-------|-------------|----------------|
-| 1 · Mar 8/12 | Descubrimiento | Feed + 4 historias | Atraer, dar precio, pedir la reserva | Consultas y visitas al perfil |
-| 2 · Mié 9/12 | Deseo | Historias con encuesta | Interacción, saber qué variedad atrae | Votos y respuestas |
-| 3 · Jue 10/12 | Deseo → confianza | Reel + feed detalles | Mostrar el cuidado en el producto | Reproducciones, guardados, consultas |
-| 4 · Vie 11/12 | Conversión | Historias de pedidos | Precio, cómo reservar, cierre | **Pedidos confirmados** |
+Por la fecha de entrega (23/12 y 30/12) la campaña se comprime de 4 a **2 días intensivos**. Se mantienen las tres etapas del brief (descubrimiento, deseo, conversión) y **todas las piezas ya hechas**: solo cambia cuándo se publican.
 
-Regla que ordena todo: **cada pieza termina con una acción concreta** (escribir por mensaje privado), y la métrica que importa es *pedidos confirmados*, no likes.
+### Día 1 · Miércoles 9/12 → Descubrimiento + Deseo
+| Hora | Pieza | Acción |
+|------|-------|--------|
+| 12:30 | Historias `D1_s1_anuncio` y `D1_s2_presentacion` | Programable |
+| 16:00 | Historia `D2_s1_team_chocolate` | **Manual:** sticker de encuesta |
+| **19:30** | **Feed `D1_feed_lanzamiento`** | Programable |
+| 20:30 | Historias `D1_s3_precio` y `D1_s4_reservar` + compartir el feed a historias | Manual (sticker de link) |
+| 12:30 y 20:30 | Estados de WhatsApp `WA_D1_lanzamiento` (12:30) y `WA_D2_chocolate` (20:30) | Manual |
 
-**Por qué sin "últimas unidades":** no hay dato real que lo respalde, así que no se usa. La urgencia legítima que sí podés usar es la **fecha límite de pedidos** (dato #5) y que es una **edición especial / primera edición**.
+### Día 2 · Jueves 10/12 → Deseo + Conversión
+| Hora | Pieza | Acción |
+|------|-------|--------|
+| 12:30 | Historia `D4_s1_seguimos`, más el resultado de la encuesta ("ganó team chocolate / frutos secos") | Manual |
+| **19:30** | **Reel** (opción A) o feed `D3_feed_detalles` (opción B) | Programable |
+| 20:30 | Historias `D4_s2_precio_reserva` y `D2_s2_reserva_chocolate` + compartir el Reel a historias | Manual (sticker de link) |
+| 12:30 y 20:30 | Estados de WhatsApp `WA_D3_detalles` (12:30) y `WA_D4_seguimos` (20:30) | Manual |
+
+### Mantenimiento · desde el viernes 11/12 hasta tu fecha límite de pedidos
+No hace falta diseñar nada nuevo. Alcanza con:
+- **1 historia por día de producción real** (el pan dulce en el molde, empaque, preparativos).
+- **Un recordatorio** de fecha límite 3–4 días antes del cierre ("últimos días para reservar para el 23/12"). Solo con la fecha real; sirve de urgencia legítima.
+- Reutilizar `D4_s2_precio_reserva` o `WA_D4_seguimos` como recordatorio.
+- Responder consultas dentro de la hora (es lo que más convierte).
+- Un recordatorio aparte para la entrega del 30/12 (Año Nuevo): re-publicar el feed D1 con la frase "Para Año Nuevo también".
+
+**Fechas límite:** definí cuándo dejás de aceptar pedidos para el 23/12 y para el 30/12 (ver §0). Con 2 días de campaña, tener esa fecha clara es lo que más empuja a reservar rápido.
+
+### Qué se ajustó respecto del plan de 4 días
+| Antes | Ahora |
+|-------|-------|
+| Día 2 solo para la encuesta | Encuesta a las 16:00 del Día 1, y su resultado se usa el Día 2 |
+| Día 3 para mostrar detalles | Reel/feed de detalles el Día 2 a las 19:30 |
+| Día 4 solo para reservas | Historias de pedidos el Día 2 + mantenimiento hasta la fecha límite |
+
+**Cómo medir:** mismo criterio, pero con menos datos. Lo que cuenta es **pedidos confirmados**; con solo 2 días, no saques conclusiones fuertes sobre horarios o piezas.
 
 ---
 
@@ -66,7 +93,7 @@ Regla que ordena todo: **cada pieza termina con una acción concreta** (escribir
 
 ---
 
-## 3. Día 1 · Lanzamiento (martes)
+## 3. Piezas del Día 1 · Lanzamiento (miércoles 9/12)
 
 ### Feed 1080×1350 — `piezas/feed/D1_feed_lanzamiento.png`
 **Texto en imagen:** ¡Llegó nuestra primera edición de *Pan Dulce Artesanal*! · $9.990 precio de lanzamiento · Escribinos por mensaje privado para reservar el tuyo.
@@ -90,7 +117,7 @@ Para reservar el tuyo, escribinos por mensaje privado. ¡Te esperamos!
 ```
 *(Hashtags: ver criterio en §9.)*
 
-### Historias 1080×1920 — publicar a las **12:30** (s1, s2) y **20:30** (s3, s4)
+### Historias 1080×1920 — **12:30** (s1, s2) y **20:30** (s3, s4)
 | Hist. | Archivo | Texto | Acción manual |
 |-------|---------|-------|---------------|
 | s1 | `D1_s1_anuncio` | ¡Llegó nuestra primera edición! · Pan Dulce Artesanal · Edición 01 | — |
@@ -100,7 +127,7 @@ Para reservar el tuyo, escribinos por mensaje privado. ¡Te esperamos!
 
 ---
 
-## 4. Día 2 · Generar antojo (miércoles)
+## 4. Piezas de encuesta · Antojo (Día 1 a las 16:00 + Día 2 a las 20:30)
 
 Foto: `foto-1`, la variedad con chips de chocolate (si el recorte no la muestra bien, ajustá `focus` en `src/build.py`).
 
@@ -116,10 +143,10 @@ Foto: `foto-1`, la variedad con chips de chocolate (si el recorte no la muestra 
 
 ---
 
-## 5. Día 3 · Mostrar los detalles (jueves)
+## 5. Piezas de detalle · (Día 2 · jueves 10/12, 19:30)
 
 ### Opción A (recomendada) · Reel — ver guion en §6
-Publicar a las **19:30**. Portada del Reel: `piezas/feed/D3_feed_detalles.png` (recortada al centro 4:5 sirve también como publicación de feed aparte).
+Publicar el Día 2 a las **19:30**. Portada del Reel: `piezas/feed/D3_feed_detalles.png` (recortada al centro 4:5 sirve también como publicación de feed aparte).
 
 ### Opción B (si no llegás a grabar) · Feed 1080×1350 — `piezas/feed/D3_feed_detalles.png`
 **Texto en imagen:** Los detalles hacen la diferencia · Glasé blanco, frutos secos, pasas y una presentación pensada para lucirse en la mesa · $9.990 · ¿Ya reservaste el tuyo?
@@ -167,7 +194,7 @@ Cuadros de referencia: `piezas/reel/R1…R6.png` · Borrador armado: `piezas/ree
 
 ---
 
-## 7. Día 4 · Impulsar reservas (viernes)
+## 7. Piezas de reservas · (Día 2 a las 12:30 y 20:30, y mantenimiento)
 
 | Hora | Archivo | Texto | Acción manual |
 |------|---------|-------|---------------|
@@ -218,10 +245,10 @@ Se publican a mano desde el celular. Dos estados por día, **12:30 y 20:30**, as
 ### Qué se programa y qué es manual
 | Programable (Meta Business Suite, gratis) | Manual |
 |---|---|
-| Feed D1 (19:30 del martes) | Encuesta y stickers interactivos |
-| Reel o feed D3 (19:30 del jueves) | Respuestas a consultas y votos |
-| Historias estáticas (s1, s2, s3 del Día 1; D4 s1) | Historias de producción real |
-| | Recordatorios de reserva del Día 4 |
+| Feed D1 (19:30 del miércoles) | Encuesta y stickers interactivos |
+| Reel o feed D3 (19:30 del jueves, Día 2) | Respuestas a consultas y votos |
+| Historias estáticas (s1, s2 del Día 1; D4 s1 del Día 2) | Historias de producción real |
+| | Recordatorios de reserva (Día 2 y mantenimiento) |
 | | Estados de WhatsApp |
 
 Los stickers (link, encuesta) se agregan en la app, así que programá solo lo que no los necesita. Programar no penaliza el alcance orgánico; no hay motivo para evitarlo.
@@ -231,7 +258,7 @@ Los stickers (link, encuesta) se agregan en la app, así que programá solo lo q
 - Feed/Reel: **19:30**
 - Refuerzo de historias: **20:30**
 
-Después de los 4 días mirá en *Estadísticas > Cuándo están activos tus seguidores* y movelos. Con una cuenta nueva, los datos solo se vuelven confiables con varias publicaciones; no saques conclusiones fuertes de un solo día.
+Después de los 2 días mirá en *Estadísticas > Cuándo están activos tus seguidores* y movelos. Con una cuenta nueva, los datos solo se vuelven confiables con varias publicaciones; no saques conclusiones fuertes de un solo día.
 
 ### Hashtags
 5–6 por publicación, no más. Mezclá producto (`#PanDulce`, `#PanDulceArtesanal`), temporada (`#Navidad`) y marca (`#Sablee`). Evitá los gigantes (`#food`, `#love`): no te encuentra nadie.
