@@ -48,7 +48,7 @@ ws.conditional_formatting.add(f"I2:I{N+1}",CellIsRule(operator="equal",formula=[
 # Métricas diarias
 m=wb.create_sheet("Métricas diarias",1)
 m["A1"]="Seguimiento diario (cargá a la noche, 5 minutos)";m["A1"].font=Font(bold=True,size=14,color=BR)
-head(m,3,["Indicador","Día 1 - Mié 9/12","Día 2 - Jue 10/12","Mantenimiento 11 al 16/12","Mantenimiento 17/12 en adelante","Total / promedio"])
+head(m,3,["Indicador","Día 1 - Mar 8/12","Día 2 - Mié 9/12","Mantenimiento 10 al 16/12","Mantenimiento 17/12 en adelante","Total / promedio"])
 m["A2"]="Fecha →"
 for i,c in enumerate("BCDE"):m[f"{c}2"].number_format="dd/mm";m[f"{c}2"].fill=inp
 inds=[("Alcance publicación feed",),("Reproducciones del Reel",),("Visualizaciones de historias (promedio)",),("Respuestas a historias / votos encuesta",),("Visitas al perfil",),("Clics en WhatsApp",),("Consultas recibidas (DM + WhatsApp)",),("Pedidos confirmados",),("Ventas concretadas ($)",)]

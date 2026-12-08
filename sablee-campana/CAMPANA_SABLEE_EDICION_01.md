@@ -37,7 +37,20 @@ Retiro en González Catán · Entregas hasta 3 km
 wa.me/5491132875676
 ```
 
-**Fecha:** hoy es martes 8/12 (feriado). El Día 1 es el miércoles 9/12; si podés arrancar esta misma noche con el feed, ganás un día de reservas.
+**Fecha:** el Día 1 es **hoy, martes 8/12** (feriado: la gente está en casa y con el celular en mano) y el Día 2 es mañana, martes 8/12.
+
+---
+
+## Hoy, en orden (martes 8/12)
+
+1. **Ahora:** poné la bio con el link `wa.me/5491132875676` y probá mandarte un mensaje desde otra cuenta.
+2. **Si ya pasó el mediodía:** subí ya las historias `D1_s1_anuncio` y `D1_s2_presentacion` (no esperes a otro día) y corré el resto de la tarde tal cual.
+3. **16:00:** historia `D2_s1_team_chocolate` con la encuesta (opciones "¡Obvio! 🍫" / "Prefiero frutos secos").
+4. **19:30:** feed `D1_feed_lanzamiento` con el caption de §3 (programalo en Meta Business Suite ahora y te olvidás).
+5. **20:30:** historias `D1_s3_precio` y `D1_s4_reservar`, y compartí el feed a historias. Estados de WhatsApp: `WA_D1_lanzamiento` y después `WA_D2_chocolate`.
+6. **Todo el día:** respondé cada mensaje y anotalo en la planilla (§9).
+
+Lo único que **no** tenés todavía es el monto de la seña y tu alias/CBU: dejá la respuesta "Cómo reservar" (§7) completa antes de las 19:30, así no se te escapa la primera consulta.
 
 ---
 
@@ -45,7 +58,7 @@ wa.me/5491132875676
 
 Por la fecha de entrega (23/12 y 30/12) la campaña se comprime de 4 a **2 días intensivos**. Se mantienen las tres etapas del brief (descubrimiento, deseo, conversión) y **todas las piezas ya hechas**: solo cambia cuándo se publican.
 
-### Día 1 · Miércoles 9/12 → Descubrimiento + Deseo
+### Día 1 · Martes 8/12 → Descubrimiento + Deseo
 | Hora | Pieza | Acción |
 |------|-------|--------|
 | 12:30 | Historias `D1_s1_anuncio` y `D1_s2_presentacion` | Programable |
@@ -54,7 +67,7 @@ Por la fecha de entrega (23/12 y 30/12) la campaña se comprime de 4 a **2 días
 | 20:30 | Historias `D1_s3_precio` y `D1_s4_reservar` + compartir el feed a historias | Manual (sticker de link) |
 | 12:30 y 20:30 | Estados de WhatsApp `WA_D1_lanzamiento` (12:30) y `WA_D2_chocolate` (20:30) | Manual |
 
-### Día 2 · Jueves 10/12 → Deseo + Conversión
+### Día 2 · Miércoles 9/12 → Deseo + Conversión
 | Hora | Pieza | Acción |
 |------|-------|--------|
 | 12:30 | Historia `D4_s1_seguimos`, más el resultado de la encuesta ("ganó team chocolate / frutos secos") | Manual |
@@ -62,7 +75,7 @@ Por la fecha de entrega (23/12 y 30/12) la campaña se comprime de 4 a **2 días
 | 20:30 | Historias `D4_s2_precio_reserva` y `D2_s2_reserva_chocolate` + compartir el Reel a historias | Manual (sticker de link) |
 | 12:30 y 20:30 | Estados de WhatsApp `WA_D3_detalles` (12:30) y `WA_D4_seguimos` (20:30) | Manual |
 
-### Mantenimiento · desde el viernes 11/12 hasta tu fecha límite de pedidos
+### Mantenimiento · desde el jueves 10/12 hasta tu fecha límite de pedidos
 No hace falta diseñar nada nuevo. Alcanza con:
 - **1 historia por día de producción real** (el pan dulce en el molde, empaque, preparativos).
 - **Un recordatorio** de fecha límite 3–4 días antes del cierre ("últimos días para reservar para el 23/12"). Solo con la fecha real; sirve de urgencia legítima.
@@ -93,7 +106,7 @@ No hace falta diseñar nada nuevo. Alcanza con:
 
 ---
 
-## 3. Piezas del Día 1 · Lanzamiento (miércoles 9/12)
+## 3. Piezas del Día 1 · Lanzamiento (martes 8/12)
 
 ### Feed 1080×1350 — `piezas/feed/D1_feed_lanzamiento.png`
 **Texto en imagen:** ¡Llegó nuestra primera edición de *Pan Dulce Artesanal*! · $9.990 precio de lanzamiento · Escribinos por mensaje privado para reservar el tuyo.
@@ -143,7 +156,7 @@ Foto: `foto-1`, la variedad con chips de chocolate (si el recorte no la muestra 
 
 ---
 
-## 5. Piezas de detalle · (Día 2 · jueves 10/12, 19:30)
+## 5. Piezas de detalle · (Día 2 · miércoles 9/12, 19:30)
 
 ### Opción A (recomendada) · Reel — ver guion en §6
 Publicar el Día 2 a las **19:30**. Portada del Reel: `piezas/feed/D3_feed_detalles.png` (recortada al centro 4:5 sirve también como publicación de feed aparte).
@@ -245,8 +258,8 @@ Se publican a mano desde el celular. Dos estados por día, **12:30 y 20:30**, as
 ### Qué se programa y qué es manual
 | Programable (Meta Business Suite, gratis) | Manual |
 |---|---|
-| Feed D1 (19:30 del miércoles) | Encuesta y stickers interactivos |
-| Reel o feed D3 (19:30 del jueves, Día 2) | Respuestas a consultas y votos |
+| Feed D1 (19:30 del martes) | Encuesta y stickers interactivos |
+| Reel o feed D3 (19:30 del miércoles, Día 2) | Respuestas a consultas y votos |
 | Historias estáticas (s1, s2 del Día 1; D4 s1 del Día 2) | Historias de producción real |
 | | Recordatorios de reserva (Día 2 y mantenimiento) |
 | | Estados de WhatsApp |
